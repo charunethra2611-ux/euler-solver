@@ -1,0 +1,15 @@
+type Step = 
+ record {
+   iteration: nat;
+   x: float64;
+   y: float64;
+ };
+type EulerResult = 
+ variant {
+   err: text;
+   ok: vec Step;
+ };
+service : {
+  solveEuler: (f: text, x0: float64, y0: float64, h: float64, n: nat) ->
+   (EulerResult) query;
+}

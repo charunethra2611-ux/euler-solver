@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "DM Sans";
+    --font-body: "General Sans";
+    --font-mono: "JetBrains Mono";
+    --radius: 0.375rem;
+
+    --background: 0.99 0 0;
+    --foreground: 0.15 0.01 0;
+    --card: 0.98 0.01 0;
+    --card-foreground: 0.12 0.01 0;
+    --popover: 0.98 0.01 0;
+    --popover-foreground: 0.12 0.01 0;
+
+    --primary: 0.48 0.19 264;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.93 0.02 0;
+    --secondary-foreground: 0.25 0.01 0;
+    --muted: 0.92 0 0;
+    --muted-foreground: 0.55 0.01 0;
+
+    --accent: 0.65 0.22 40;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.01 0;
+    --input: 0.95 0.01 0;
+    --ring: 0.48 0.19 264;
+
+    --chart-1: 0.48 0.19 264;
+    --chart-2: 0.6 0.12 185;
+    --chart-3: 0.4 0.07 227;
+    --chart-4: 0.68 0.2 75;
+    --chart-5: 0.55 0.18 45;
+
+    --sidebar: 0.97 0.01 0;
+    --sidebar-foreground: 0.15 0.01 0;
+    --sidebar-primary: 0.48 0.19 264;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.93 0.02 0;
+    --sidebar-accent-foreground: 0.25 0.01 0;
+    --sidebar-border: 0.88 0.01 0;
+    --sidebar-ring: 0.48 0.19 264;
+  }
+
+  .dark {
+    --background: 0.13 0.01 0;
+    --foreground: 0.92 0.01 0;
+    --card: 0.17 0.01 0;
+    --card-foreground: 0.92 0.01 0;
+    --popover: 0.22 0.01 0;
+    --popover-foreground: 0.92 0.01 0;
+
+    --primary: 0.65 0.15 264;
+    --primary-foreground: 0.13 0.01 0;
+
+    --secondary: 0.28 0.01 0;
+    --secondary-foreground: 0.82 0.01 0;
+    --muted: 0.25 0.01 0;
+    --muted-foreground: 0.6 0.01 0;
+
+    --accent: 0.72 0.18 40;
+    --accent-foreground: 0.13 0.01 0;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.13 0.01 0;
+
+    --border: 0.3 0.01 0;
+    --input: 0.2 0.01 0;
+    --ring: 0.65 0.15 264;
+
+    --chart-1: 0.65 0.15 264;
+    --chart-2: 0.72 0.14 162;
+    --chart-3: 0.75 0.18 70;
+    --chart-4: 0.7 0.22 304;
+    --chart-5: 0.68 0.2 40;
+
+    --sidebar: 0.17 0.01 0;
+    --sidebar-foreground: 0.92 0.01 0;
+    --sidebar-primary: 0.65 0.15 264;
+    --sidebar-primary-foreground: 0.13 0.01 0;
+    --sidebar-accent: 0.28 0.01 0;
+    --sidebar-accent-foreground: 0.82 0.01 0;
+    --sidebar-border: 0.3 0.01 0;
+    --sidebar-ring: 0.65 0.15 264;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 400 500 600 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .table-row-highlight {
+    @apply bg-accent/10;
+  }
+
+  .form-section {
+    @apply space-y-4;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 rounded-sm border border-input bg-background text-foreground transition-smooth focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 rounded-sm bg-primary text-primary-foreground font-medium transition-smooth hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 rounded-sm border border-border bg-background text-foreground font-medium transition-smooth hover:bg-muted focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "An interactive Euler's Method differential equation solver. Enter any first-order ODE in f(x,y) form, set your initial conditions and step size, and get instant step-by-step results in a table plus a visual chart of the solution curve.",
+  "features": [
+    "Euler's Method computation for any f(x,y) expression",
+    "Step-by-step results table with iteration, x, and y columns",
+    "Line chart visualization of the solution curve",
+    "Input validation with clear error messages",
+    "Reset button to clear all inputs and results",
+    "Responsive academic-style layout"
+  ],
+  "category": "education",
+  "tags": [
+    "differential-equations",
+    "euler-method",
+    "math",
+    "calculator",
+    "education",
+    "engineering"
+  ],
+  "last_updated": "2026-04-13T10:19:13.701Z"
+}
